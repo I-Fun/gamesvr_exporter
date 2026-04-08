@@ -53,8 +53,6 @@ Download the latest release from the [Releases](../../releases) page.
 | Linux 386      | `gamesvr_exporter-VERSION.linux-386.tar.gz`          |
 | Windows x86_64 | `gamesvr_exporter-VERSION.windows-amd64.zip`         |
 | Windows 386    | `gamesvr_exporter-VERSION.windows-386.zip`           |
-| macOS x86_64   | `gamesvr_exporter-VERSION.darwin-amd64.tar.gz`       |
-| macOS ARM64    | `gamesvr_exporter-VERSION.darwin-arm64.tar.gz`       |
 
 Verify the checksum after downloading:
 
